@@ -1,0 +1,12 @@
+name = "oai-image-mcp"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+account_id = "aa67241d26f6ab1642f0c5e7693c0d4b"
+
+[vars]
+DEFAULT_MODEL = "gpt-image-2.6-flare"
+
+[[kv_namespaces]]
+binding = "IMAGES"
+id = "2e1d02d151154365966e1bba407df55a"
